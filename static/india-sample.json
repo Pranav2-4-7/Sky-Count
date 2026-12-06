@@ -1,0 +1,1436 @@
+{
+  "width": 590,
+  "height": 250,
+  "model": "YOLOX-S baseline / RT-DETRv4-S aerial (experimental)",
+  "baseline": {
+    "count": 34,
+    "detections": [
+      {
+        "id": "b0",
+        "box": [
+          0.223902,
+          0.851578,
+          0.375109,
+          1.0
+        ],
+        "confidence": 0.8948,
+        "label": "car",
+        "status": "shared",
+        "pair": "i14"
+      },
+      {
+        "id": "b1",
+        "box": [
+          0.609346,
+          0.67429,
+          0.747254,
+          0.950363
+        ],
+        "confidence": 0.8416,
+        "label": "car",
+        "status": "shared",
+        "pair": "i23"
+      },
+      {
+        "id": "b2",
+        "box": [
+          0.174912,
+          0.644419,
+          0.361245,
+          0.986175
+        ],
+        "confidence": 0.8383,
+        "label": "bus",
+        "status": "shared",
+        "pair": "i39"
+      },
+      {
+        "id": "b3",
+        "box": [
+          0.51042,
+          0.899207,
+          0.641815,
+          1.0
+        ],
+        "confidence": 0.7752,
+        "label": "car",
+        "status": "shared",
+        "pair": "i62"
+      },
+      {
+        "id": "b4",
+        "box": [
+          0.465765,
+          0.801637,
+          0.57892,
+          0.995307
+        ],
+        "confidence": 0.7597,
+        "label": "car",
+        "status": "shared",
+        "pair": "i0"
+      },
+      {
+        "id": "b5",
+        "box": [
+          0.373297,
+          0.757743,
+          0.482501,
+          0.970276
+        ],
+        "confidence": 0.7527,
+        "label": "car",
+        "status": "shared",
+        "pair": "i2"
+      },
+      {
+        "id": "b6",
+        "box": [
+          0.558234,
+          0.706418,
+          0.63634,
+          0.898348
+        ],
+        "confidence": 0.726,
+        "label": "car",
+        "status": "shared",
+        "pair": "i7"
+      },
+      {
+        "id": "b7",
+        "box": [
+          0.6384,
+          0.936619,
+          0.751469,
+          1.0
+        ],
+        "confidence": 0.6684,
+        "label": "car",
+        "status": "baseline-only",
+        "pair": null
+      },
+      {
+        "id": "b8",
+        "box": [
+          0.354582,
+          0.682942,
+          0.469139,
+          0.848663
+        ],
+        "confidence": 0.6451,
+        "label": "car",
+        "status": "shared",
+        "pair": "i3"
+      },
+      {
+        "id": "b9",
+        "box": [
+          0.11582,
+          0.514986,
+          0.201342,
+          0.649013
+        ],
+        "confidence": 0.5994,
+        "label": "car",
+        "status": "shared",
+        "pair": "i8"
+      },
+      {
+        "id": "b10",
+        "box": [
+          0.005502,
+          0.599264,
+          0.18363,
+          1.0
+        ],
+        "confidence": 0.5888,
+        "label": "bus",
+        "status": "shared",
+        "pair": "i38"
+      },
+      {
+        "id": "b11",
+        "box": [
+          0.777499,
+          0.520965,
+          0.969998,
+          0.995134
+        ],
+        "confidence": 0.5463,
+        "label": "car",
+        "status": "shared",
+        "pair": "i29"
+      },
+      {
+        "id": "b12",
+        "box": [
+          0.266724,
+          0.462597,
+          0.341888,
+          0.575829
+        ],
+        "confidence": 0.544,
+        "label": "car",
+        "status": "shared",
+        "pair": "i19"
+      },
+      {
+        "id": "b13",
+        "box": [
+          0.029824,
+          0.388119,
+          0.154105,
+          0.603077
+        ],
+        "confidence": 0.5402,
+        "label": "bus",
+        "status": "shared",
+        "pair": "i17"
+      },
+      {
+        "id": "b14",
+        "box": [
+          0.70715,
+          0.512118,
+          0.781657,
+          0.686672
+        ],
+        "confidence": 0.5201,
+        "label": "car",
+        "status": "shared",
+        "pair": "i12"
+      },
+      {
+        "id": "b15",
+        "box": [
+          0.47198,
+          0.698462,
+          0.569294,
+          0.816228
+        ],
+        "confidence": 0.5188,
+        "label": "car",
+        "status": "shared",
+        "pair": "i1"
+      },
+      {
+        "id": "b16",
+        "box": [
+          0.320864,
+          0.422445,
+          0.374311,
+          0.535993
+        ],
+        "confidence": 0.5045,
+        "label": "car",
+        "status": "shared",
+        "pair": "i28"
+      },
+      {
+        "id": "b17",
+        "box": [
+          0.272853,
+          0.563065,
+          0.349479,
+          0.649477
+        ],
+        "confidence": 0.4961,
+        "label": "car",
+        "status": "shared",
+        "pair": "i21"
+      },
+      {
+        "id": "b18",
+        "box": [
+          0.486552,
+          0.291849,
+          0.559399,
+          0.471103
+        ],
+        "confidence": 0.486,
+        "label": "car",
+        "status": "shared",
+        "pair": "i42"
+      },
+      {
+        "id": "b19",
+        "box": [
+          0.134313,
+          0.300024,
+          0.210618,
+          0.451408
+        ],
+        "confidence": 0.4747,
+        "label": "bus",
+        "status": "shared",
+        "pair": "i45"
+      },
+      {
+        "id": "b20",
+        "box": [
+          0.423562,
+          0.168745,
+          0.492092,
+          0.324112
+        ],
+        "confidence": 0.4674,
+        "label": "bus",
+        "status": "shared",
+        "pair": "i34"
+      },
+      {
+        "id": "b21",
+        "box": [
+          0.418703,
+          0.34046,
+          0.488932,
+          0.550193
+        ],
+        "confidence": 0.4657,
+        "label": "car",
+        "status": "shared",
+        "pair": "i24"
+      },
+      {
+        "id": "b22",
+        "box": [
+          0.486777,
+          0.603388,
+          0.556467,
+          0.711831
+        ],
+        "confidence": 0.4427,
+        "label": "car",
+        "status": "shared",
+        "pair": "i4"
+      },
+      {
+        "id": "b23",
+        "box": [
+          0.227244,
+          0.423235,
+          0.287,
+          0.559682
+        ],
+        "confidence": 0.4314,
+        "label": "car",
+        "status": "shared",
+        "pair": "i11"
+      },
+      {
+        "id": "b24",
+        "box": [
+          0.181164,
+          0.576527,
+          0.255335,
+          0.63937
+        ],
+        "confidence": 0.4189,
+        "label": "car",
+        "status": "shared",
+        "pair": "i20"
+      },
+      {
+        "id": "b25",
+        "box": [
+          0.514532,
+          0.642299,
+          0.59878,
+          0.742248
+        ],
+        "confidence": 0.4069,
+        "label": "car",
+        "status": "shared",
+        "pair": "i22"
+      },
+      {
+        "id": "b26",
+        "box": [
+          0.616387,
+          0.297641,
+          0.699258,
+          0.521929
+        ],
+        "confidence": 0.3766,
+        "label": "truck",
+        "status": "shared",
+        "pair": "i15"
+      },
+      {
+        "id": "b27",
+        "box": [
+          0.092744,
+          0.225341,
+          0.20613,
+          0.392105
+        ],
+        "confidence": 0.3679,
+        "label": "bus",
+        "status": "shared",
+        "pair": "i69"
+      },
+      {
+        "id": "b28",
+        "box": [
+          0.472843,
+          0.217261,
+          0.537448,
+          0.352361
+        ],
+        "confidence": 0.3676,
+        "label": "bus",
+        "status": "shared",
+        "pair": "i72"
+      },
+      {
+        "id": "b29",
+        "box": [
+          0.584854,
+          0.562548,
+          0.695483,
+          0.706008
+        ],
+        "confidence": 0.3571,
+        "label": "car",
+        "status": "shared",
+        "pair": "i32"
+      },
+      {
+        "id": "b30",
+        "box": [
+          0.240658,
+          0.199914,
+          0.309118,
+          0.321177
+        ],
+        "confidence": 0.3468,
+        "label": "bus",
+        "status": "baseline-only",
+        "pair": null
+      },
+      {
+        "id": "b31",
+        "box": [
+          0.519088,
+          0.559388,
+          0.583953,
+          0.64161
+        ],
+        "confidence": 0.3457,
+        "label": "car",
+        "status": "shared",
+        "pair": "i5"
+      },
+      {
+        "id": "b32",
+        "box": [
+          0.340617,
+          0.528733,
+          0.38849,
+          0.617597
+        ],
+        "confidence": 0.3312,
+        "label": "car",
+        "status": "shared",
+        "pair": "i48"
+      },
+      {
+        "id": "b33",
+        "box": [
+          0.302896,
+          0.221773,
+          0.360617,
+          0.339889
+        ],
+        "confidence": 0.3246,
+        "label": "bus",
+        "status": "shared",
+        "pair": "i60"
+      }
+    ],
+    "ms": 255
+  },
+  "improved": {
+    "count": 74,
+    "detections": [
+      {
+        "id": "i0",
+        "box": [
+          0.453651,
+          0.798477,
+          0.579905,
+          0.99782
+        ],
+        "confidence": 0.7772,
+        "label": "car",
+        "status": "shared",
+        "pair": "b4"
+      },
+      {
+        "id": "i1",
+        "box": [
+          0.468508,
+          0.695846,
+          0.565207,
+          0.850884
+        ],
+        "confidence": 0.7644,
+        "label": "car",
+        "status": "shared",
+        "pair": "b15"
+      },
+      {
+        "id": "i2",
+        "box": [
+          0.370238,
+          0.749224,
+          0.480625,
+          0.9631
+        ],
+        "confidence": 0.7532,
+        "label": "car",
+        "status": "shared",
+        "pair": "b5"
+      },
+      {
+        "id": "i3",
+        "box": [
+          0.353479,
+          0.677643,
+          0.467254,
+          0.84123
+        ],
+        "confidence": 0.7514,
+        "label": "car",
+        "status": "shared",
+        "pair": "b8"
+      },
+      {
+        "id": "i4",
+        "box": [
+          0.483263,
+          0.597202,
+          0.559244,
+          0.730863
+        ],
+        "confidence": 0.7011,
+        "label": "car",
+        "status": "shared",
+        "pair": "b22"
+      },
+      {
+        "id": "i5",
+        "box": [
+          0.516344,
+          0.555626,
+          0.585702,
+          0.666233
+        ],
+        "confidence": 0.6969,
+        "label": "car",
+        "status": "shared",
+        "pair": "b31"
+      },
+      {
+        "id": "i6",
+        "box": [
+          0.741653,
+          0.475066,
+          0.807197,
+          0.606024
+        ],
+        "confidence": 0.6955,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i7",
+        "box": [
+          0.557037,
+          0.69951,
+          0.65145,
+          0.879828
+        ],
+        "confidence": 0.6948,
+        "label": "car",
+        "status": "shared",
+        "pair": "b6"
+      },
+      {
+        "id": "i8",
+        "box": [
+          0.115964,
+          0.510172,
+          0.201767,
+          0.64472
+        ],
+        "confidence": 0.6827,
+        "label": "car",
+        "status": "shared",
+        "pair": "b9"
+      },
+      {
+        "id": "i9",
+        "box": [
+          0.280727,
+          0.388633,
+          0.347047,
+          0.49208
+        ],
+        "confidence": 0.6758,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i10",
+        "box": [
+          0.551706,
+          0.514753,
+          0.61852,
+          0.625732
+        ],
+        "confidence": 0.6732,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i11",
+        "box": [
+          0.226099,
+          0.420153,
+          0.291604,
+          0.534014
+        ],
+        "confidence": 0.662,
+        "label": "car",
+        "status": "shared",
+        "pair": "b23"
+      },
+      {
+        "id": "i12",
+        "box": [
+          0.70569,
+          0.514066,
+          0.782414,
+          0.684755
+        ],
+        "confidence": 0.6607,
+        "label": "car",
+        "status": "shared",
+        "pair": "b14"
+      },
+      {
+        "id": "i13",
+        "box": [
+          0.695561,
+          0.451252,
+          0.756531,
+          0.555087
+        ],
+        "confidence": 0.656,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i14",
+        "box": [
+          0.222189,
+          0.849812,
+          0.374066,
+          1.0
+        ],
+        "confidence": 0.645,
+        "label": "car",
+        "status": "shared",
+        "pair": "b0"
+      },
+      {
+        "id": "i15",
+        "box": [
+          0.611628,
+          0.291762,
+          0.697046,
+          0.499935
+        ],
+        "confidence": 0.6381,
+        "label": "truck",
+        "status": "shared",
+        "pair": "b26"
+      },
+      {
+        "id": "i16",
+        "box": [
+          0.625924,
+          0.509034,
+          0.690519,
+          0.619787
+        ],
+        "confidence": 0.6356,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i17",
+        "box": [
+          0.030028,
+          0.390772,
+          0.157255,
+          0.594302
+        ],
+        "confidence": 0.6352,
+        "label": "truck",
+        "status": "shared",
+        "pair": "b13"
+      },
+      {
+        "id": "i18",
+        "box": [
+          0.832028,
+          0.304552,
+          0.881203,
+          0.389756
+        ],
+        "confidence": 0.6344,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i19",
+        "box": [
+          0.28355,
+          0.458717,
+          0.348012,
+          0.571812
+        ],
+        "confidence": 0.6333,
+        "label": "car",
+        "status": "shared",
+        "pair": "b12"
+      },
+      {
+        "id": "i20",
+        "box": [
+          0.180744,
+          0.571006,
+          0.259822,
+          0.689983
+        ],
+        "confidence": 0.6197,
+        "label": "car",
+        "status": "shared",
+        "pair": "b24"
+      },
+      {
+        "id": "i21",
+        "box": [
+          0.272823,
+          0.560716,
+          0.348006,
+          0.683888
+        ],
+        "confidence": 0.6197,
+        "label": "car",
+        "status": "shared",
+        "pair": "b17"
+      },
+      {
+        "id": "i22",
+        "box": [
+          0.513206,
+          0.637677,
+          0.593688,
+          0.780625
+        ],
+        "confidence": 0.6116,
+        "label": "car",
+        "status": "shared",
+        "pair": "b25"
+      },
+      {
+        "id": "i23",
+        "box": [
+          0.607886,
+          0.67144,
+          0.748085,
+          0.942461
+        ],
+        "confidence": 0.6113,
+        "label": "van",
+        "status": "shared",
+        "pair": "b1"
+      },
+      {
+        "id": "i24",
+        "box": [
+          0.418117,
+          0.407272,
+          0.484401,
+          0.541525
+        ],
+        "confidence": 0.605,
+        "label": "car",
+        "status": "shared",
+        "pair": "b21"
+      },
+      {
+        "id": "i25",
+        "box": [
+          0.648539,
+          0.479395,
+          0.707819,
+          0.578992
+        ],
+        "confidence": 0.6014,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i26",
+        "box": [
+          0.485773,
+          0.38694,
+          0.540447,
+          0.475317
+        ],
+        "confidence": 0.5905,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i27",
+        "box": [
+          0.834136,
+          0.272664,
+          0.875397,
+          0.336702
+        ],
+        "confidence": 0.5842,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i28",
+        "box": [
+          0.320671,
+          0.416894,
+          0.381009,
+          0.522886
+        ],
+        "confidence": 0.581,
+        "label": "car",
+        "status": "shared",
+        "pair": "b16"
+      },
+      {
+        "id": "i29",
+        "box": [
+          0.780446,
+          0.511177,
+          0.97152,
+          0.975584
+        ],
+        "confidence": 0.5716,
+        "label": "truck",
+        "status": "shared",
+        "pair": "b11"
+      },
+      {
+        "id": "i30",
+        "box": [
+          0.811947,
+          0.363278,
+          0.8641,
+          0.45996
+        ],
+        "confidence": 0.5639,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i31",
+        "box": [
+          0.724326,
+          0.395919,
+          0.773188,
+          0.489092
+        ],
+        "confidence": 0.563,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i32",
+        "box": [
+          0.611641,
+          0.55686,
+          0.6961,
+          0.701333
+        ],
+        "confidence": 0.5526,
+        "label": "car",
+        "status": "shared",
+        "pair": "b29"
+      },
+      {
+        "id": "i33",
+        "box": [
+          0.754327,
+          0.31447,
+          0.802651,
+          0.395409
+        ],
+        "confidence": 0.538,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i34",
+        "box": [
+          0.410795,
+          0.149883,
+          0.490354,
+          0.315254
+        ],
+        "confidence": 0.5355,
+        "label": "truck",
+        "status": "shared",
+        "pair": "b20"
+      },
+      {
+        "id": "i35",
+        "box": [
+          0.172792,
+          0.457641,
+          0.244897,
+          0.585024
+        ],
+        "confidence": 0.5199,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i36",
+        "box": [
+          0.323048,
+          0.333863,
+          0.376739,
+          0.421239
+        ],
+        "confidence": 0.5188,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i37",
+        "box": [
+          0.743424,
+          0.253214,
+          0.78413,
+          0.313676
+        ],
+        "confidence": 0.5164,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i38",
+        "box": [
+          0.001183,
+          0.650205,
+          0.191211,
+          0.999404
+        ],
+        "confidence": 0.5128,
+        "label": "truck",
+        "status": "shared",
+        "pair": "b10"
+      },
+      {
+        "id": "i39",
+        "box": [
+          0.172832,
+          0.646968,
+          0.360825,
+          0.973123
+        ],
+        "confidence": 0.5114,
+        "label": "van",
+        "status": "shared",
+        "pair": "b2"
+      },
+      {
+        "id": "i40",
+        "box": [
+          0.154413,
+          0.392995,
+          0.214882,
+          0.503941
+        ],
+        "confidence": 0.5096,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i41",
+        "box": [
+          0.54059,
+          0.199467,
+          0.579918,
+          0.271581
+        ],
+        "confidence": 0.5088,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i42",
+        "box": [
+          0.486939,
+          0.286835,
+          0.558015,
+          0.434142
+        ],
+        "confidence": 0.5024,
+        "label": "van",
+        "status": "shared",
+        "pair": "b18"
+      },
+      {
+        "id": "i43",
+        "box": [
+          0.851039,
+          0.236264,
+          0.890517,
+          0.308647
+        ],
+        "confidence": 0.4982,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i44",
+        "box": [
+          0.775077,
+          0.347602,
+          0.823118,
+          0.431882
+        ],
+        "confidence": 0.4925,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i45",
+        "box": [
+          0.130654,
+          0.292329,
+          0.213266,
+          0.433783
+        ],
+        "confidence": 0.4914,
+        "label": "van",
+        "status": "shared",
+        "pair": "b19"
+      },
+      {
+        "id": "i46",
+        "box": [
+          0.724856,
+          0.30148,
+          0.766778,
+          0.368162
+        ],
+        "confidence": 0.486,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i47",
+        "box": [
+          0.576067,
+          0.567745,
+          0.640913,
+          0.694121
+        ],
+        "confidence": 0.4837,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i48",
+        "box": [
+          0.339204,
+          0.516886,
+          0.401757,
+          0.632936
+        ],
+        "confidence": 0.4705,
+        "label": "car",
+        "status": "shared",
+        "pair": "b32"
+      },
+      {
+        "id": "i49",
+        "box": [
+          0.790016,
+          0.272929,
+          0.833838,
+          0.344464
+        ],
+        "confidence": 0.4691,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i50",
+        "box": [
+          0.70266,
+          0.320896,
+          0.74797,
+          0.404412
+        ],
+        "confidence": 0.4649,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i51",
+        "box": [
+          0.88641,
+          0.187353,
+          0.949069,
+          0.31728
+        ],
+        "confidence": 0.4619,
+        "label": "truck",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i52",
+        "box": [
+          0.849511,
+          0.181178,
+          0.886923,
+          0.240034
+        ],
+        "confidence": 0.4602,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i53",
+        "box": [
+          0.732198,
+          0.280376,
+          0.772345,
+          0.339359
+        ],
+        "confidence": 0.4514,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i54",
+        "box": [
+          0.573713,
+          0.234177,
+          0.6174,
+          0.308218
+        ],
+        "confidence": 0.437,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i55",
+        "box": [
+          0.130695,
+          0.612897,
+          0.226804,
+          0.774849
+        ],
+        "confidence": 0.4284,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i56",
+        "box": [
+          0.803466,
+          0.240174,
+          0.841069,
+          0.300901
+        ],
+        "confidence": 0.4283,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i57",
+        "box": [
+          0.496616,
+          0.185029,
+          0.544832,
+          0.255448
+        ],
+        "confidence": 0.4281,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i58",
+        "box": [
+          0.90898,
+          0.263808,
+          0.970766,
+          0.398197
+        ],
+        "confidence": 0.425,
+        "label": "van",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i59",
+        "box": [
+          0.878692,
+          0.37863,
+          0.926684,
+          0.470515
+        ],
+        "confidence": 0.4233,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i60",
+        "box": [
+          0.301467,
+          0.220537,
+          0.360165,
+          0.329751
+        ],
+        "confidence": 0.4233,
+        "label": "van",
+        "status": "shared",
+        "pair": "b33"
+      },
+      {
+        "id": "i61",
+        "box": [
+          0.7612,
+          0.367027,
+          0.822007,
+          0.496423
+        ],
+        "confidence": 0.408,
+        "label": "van",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i62",
+        "box": [
+          0.496515,
+          0.897479,
+          0.641642,
+          1.0
+        ],
+        "confidence": 0.4074,
+        "label": "car",
+        "status": "shared",
+        "pair": "b3"
+      },
+      {
+        "id": "i63",
+        "box": [
+          0.815305,
+          0.397493,
+          0.922488,
+          0.591753
+        ],
+        "confidence": 0.4035,
+        "label": "truck",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i64",
+        "box": [
+          0.850711,
+          0.394012,
+          0.904781,
+          0.490282
+        ],
+        "confidence": 0.3873,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i65",
+        "box": [
+          0.194254,
+          0.324852,
+          0.258143,
+          0.43424
+        ],
+        "confidence": 0.3846,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i66",
+        "box": [
+          0.427323,
+          0.311,
+          0.479057,
+          0.393661
+        ],
+        "confidence": 0.3846,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i67",
+        "box": [
+          0.814657,
+          0.2066,
+          0.848252,
+          0.258421
+        ],
+        "confidence": 0.3743,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i68",
+        "box": [
+          0.774414,
+          0.300803,
+          0.816342,
+          0.365087
+        ],
+        "confidence": 0.3697,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i69",
+        "box": [
+          0.086289,
+          0.226996,
+          0.204009,
+          0.388823
+        ],
+        "confidence": 0.3663,
+        "label": "truck",
+        "status": "shared",
+        "pair": "b27"
+      },
+      {
+        "id": "i70",
+        "box": [
+          0.776959,
+          0.206182,
+          0.809401,
+          0.258849
+        ],
+        "confidence": 0.3655,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i71",
+        "box": [
+          0.900355,
+          0.105962,
+          0.952018,
+          0.193511
+        ],
+        "confidence": 0.3652,
+        "label": "truck",
+        "status": "tile-only",
+        "pair": null
+      },
+      {
+        "id": "i72",
+        "box": [
+          0.473911,
+          0.219821,
+          0.534222,
+          0.337411
+        ],
+        "confidence": 0.3644,
+        "label": "van",
+        "status": "shared",
+        "pair": "b28"
+      },
+      {
+        "id": "i73",
+        "box": [
+          0.061787,
+          0.585968,
+          0.140782,
+          0.722451
+        ],
+        "confidence": 0.3617,
+        "label": "car",
+        "status": "tile-only",
+        "pair": null
+      }
+    ],
+    "ms": 645,
+    "tiles": 1
+  },
+  "name": "Bengaluru Ring Road congestion",
+  "alt": "Elevated view of congested lanes with cars, vans, buses and two-wheelers",
+  "image": "static/india-sample.jpg",
+  "source": "cached",
+  "original": {
+    "width": 590,
+    "height": 250
+  },
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Trafic_In_Bangalore.jpg",
+    "text": "Diptiprakashpalai / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+}

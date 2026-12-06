@@ -1,0 +1,7 @@
+.deps/
+.venv/
+.work/
+__pycache__/
+*.pyc
+weights/*.onnx
+weights/*.part
